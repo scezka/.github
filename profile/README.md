@@ -15,8 +15,10 @@
   <a href="https://scezka.com/map">Route Planner</a> ·
   <a href="https://scezka.com/discover">Community Routes</a> ·
   <a href="https://play.google.com/store/apps/details?id=com.scezka.app">Google Play</a> ·
+  <a href="https://www.linkedin.com/company/scezka/">LinkedIn</a> ·
   <a href="https://x.com/scezka_app">X</a> ·
-  <a href="https://www.threads.net/@scezka_app">Threads</a>
+  <a href="https://www.threads.net/@scezka_app">Threads</a> ·
+  <a href="https://www.instagram.com/scezka_app/">Instagram</a>
 </p>
 
 ---
